@@ -1,0 +1,87 @@
+baseURL = "https://huzen.me/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+title = "Huzen | 黄振宇"
+theme = "blowfish"
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  colorScheme = "blowfish"
+  description = "黄振宇的个人博客 — Java后端开发工程师 / AI应用开发"
+  enableSearch = true
+  showScrollToTop = true
+  showReadingTime = true
+  showWordCount = true
+  showCodeCopyButtons = true
+  defaultBackgroundImage = "hero-bg.jpg"
+
+  [params.author]
+    name = "黄振宇"
+    headline = "Java后端开发工程师 / AI应用开发"
+    image = "avatar.jpg"
+    imageQuality = 96
+    links = [
+      { email = "mailto:2932434294@qq.com" },
+    ]
+
+  [params.homepage]
+    layout = "hero"
+    homepageImage = "hero-bg.jpg"
+    showMore = false
+    showProjects = true
+    showRecent = true
+    showMoreRecent = true
+    showRecentWorks = false
+    cardView = true
+    cardViewScreenWidth = false
+
+  [params.footer]
+    showCopyright = true
+    showThemeAttribution = true
+    showAppearanceSwitcher = true
+    showScrollToTop = true
+
+  [params.meta]
+    favicon = true
+    themeColor = "#1d4ed8"
+
+  imageProcessing.cover = true
+  imageProcessing.content = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    guessSyntax = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  author = "authors"
+
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 20
+
+[[menu.main]]
+  name = "项目"
+  url = "/projects/"
+  weight = 25
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 30
